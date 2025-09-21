@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+
+
+
+
+
+.swiper {
+  
+  height: 300px;
+}
